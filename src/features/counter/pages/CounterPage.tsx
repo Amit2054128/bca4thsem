@@ -6,6 +6,7 @@ function CounterPage() {
       <Counter/>
         <div>
           <h1>this is counter APP</h1>
+          <p>this is master</p>
         </div>
     </div>
   )
